@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dsiyoqlmlqrm0"]
+
+[ext_resource type="Script" uid="uid://d1ld3ipwciv17" path="res://rintangan.gd" id="1_qhyh6"]
+[ext_resource type="Texture2D" uid="uid://dno83ay6mym85" path="res://trap_crayon_spikes.png.png" id="2_c2g1m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fttad"]
+size = Vector2(30, 120)
+
+[node name="Rintangan" type="Area2D" unique_id=952426192]
+process_mode = 1
+script = ExtResource("1_qhyh6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=831523816]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_c2g1m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=399935723]
+shape = SubResource("RectangleShape2D_fttad")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

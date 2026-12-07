@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://d3cg1ecvwsanj"]
+
+[ext_resource type="Script" uid="uid://swf877e22myk" path="res://koin.gd" id="1_q36ft"]
+[ext_resource type="Texture2D" uid="uid://c03hbvptjryiu" path="res://coin_crayon_star.png.png" id="2_wxtkl"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_fttad"]
+
+[node name="Koin" type="Area2D" unique_id=1750997520]
+process_mode = 1
+z_index = 2
+script = ExtResource("1_q36ft")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=688528775]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("2_wxtkl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1375486144]
+shape = SubResource("CircleShape2D_fttad")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1357586074]
+visible = false
+offset_left = -16.0
+offset_top = -16.0
+offset_right = 16.0
+offset_bottom = 16.0
+color = Color(1, 1, 0, 1)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

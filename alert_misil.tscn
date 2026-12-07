@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://db6r3pgtk7tuk"]
+
+[ext_resource type="Script" uid="uid://da0move85ta8u" path="res://alert_misil.gd" id="1_h7kk2"]
+[ext_resource type="Texture2D" uid="uid://bcex6ymt7fj4u" path="res://alert_crayon_mark.png.png" id="2_hc71x"]
+
+[node name="AlertMisil" type="Node2D" unique_id=873260354]
+script = ExtResource("1_h7kk2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2144288251]
+z_index = 5
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_hc71x")
+
+[node name="Sprite2D2" type="ColorRect" parent="." unique_id=1450391390]
+visible = false
+z_index = 5
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 6368.0
+offset_bottom = 6368.0
+scale = Vector2(0.010000001, 0.010000001)
+color = Color(0, 1, 1, 1)

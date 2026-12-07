@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://c4xkpryvg6rl1"]
+
+[ext_resource type="Script" uid="uid://ohn7i7cpw78k" path="res://credits.gd" id="1_nm7lk"]
+[ext_resource type="Texture2D" uid="uid://igtq7av0ruq5" path="res://menu_cover.jpg" id="2_c1t8d"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g4wvt"]
+bg_color = Color(0.99607843, 0.9411765, 0.5411765, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.47058824, 0.20784314, 0.05882353, 1)
+
+[node name="Credits" type="Control" unique_id=2134487239]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nm7lk")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=266993236]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_c1t8d")
+expand_mode = 1
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=358265713]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.007109664, 0, 0.22668475, 1)
+
+[node name="JudulCredits" type="Label" parent="." unique_id=1292009008]
+layout_mode = 0
+offset_left = 608.0
+offset_top = 168.0
+offset_right = 1049.0
+offset_bottom = 218.0
+theme_override_colors/font_color = Color(0.11764706, 0.22745098, 0.5411765, 1)
+theme_override_font_sizes/font_size = 32
+text = "CREDITS - ZERO-G ESCAPE"
+
+[node name="DaftarTim" type="Label" parent="." unique_id=1950564774]
+layout_mode = 0
+offset_left = 488.0
+offset_top = 248.0
+offset_right = 1125.0
+offset_bottom = 393.0
+theme_override_colors/font_color = Color(0.11764706, 0.22745098, 0.5411765, 1)
+theme_override_font_sizes/font_size = 24
+text = "Ketua Tim: M. Farhan Zaky 
+(NIM: 245150207111041)
+Anggota 1: Ahmad Mustiko W. 
+(NIM: 245150207111040)"
+horizontal_alignment = 1
+
+[node name="TombolKembali" type="Button" parent="." unique_id=1875149581]
+layout_mode = 0
+offset_left = 720.0
+offset_top = 472.0
+offset_right = 862.0
+offset_bottom = 503.0
+theme_override_colors/font_color = Color(0.11764706, 0.22745098, 0.5411765, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_g4wvt")
+text = "Kembali ke Menu"
+
+[connection signal="pressed" from="TombolKembali" to="." method="_on_tombol_kembali_pressed"]
